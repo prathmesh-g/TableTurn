@@ -1,0 +1,40 @@
+:root {
+  --paper: #f5f7f6; --card: #ffffff; --ink: #1c2a29; --muted: #5b6a68;
+  --line: #d3dad8; --brand: #0e5a58; --brand-ink: #ffffff; --danger: #a8281f; --notice: #e4f0ee;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 16px/1.5 "Figtree", system-ui, sans-serif; }
+h1, h2 { line-height: 1.2; margin: 0 0 .5rem; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.35rem; margin-bottom: 1rem; }
+.muted { color: var(--muted); }
+.error { color: var(--danger); margin: 0; }
+.notice { background: var(--notice); padding: .6rem .8rem; border-radius: 6px; }
+
+button, input, select { font: inherit; }
+input, select { width: 100%; padding: .6rem .7rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); }
+button { padding: .55rem .9rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; min-height: 40px; }
+button.primary { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); font-weight: 700; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+label { display: grid; gap: .3rem; font-weight: 500; }
+
+.login { min-height: 100vh; display: grid; place-items: center; padding: 1rem; }
+.login-card { width: min(380px, 100%); background: var(--card); padding: 1.75rem; border: 1px solid var(--line); border-radius: 10px; display: grid; gap: 1rem; }
+.login-card p { margin: 0; }
+
+.shell > header { display: flex; align-items: center; gap: 1rem; padding: .6rem 1rem; background: var(--brand); color: var(--brand-ink); flex-wrap: wrap; }
+.brand { font-size: 1.1rem; }
+nav { display: flex; gap: .25rem; flex: 1; flex-wrap: wrap; }
+nav a { color: var(--brand-ink); text-decoration: none; padding: .35rem .7rem; border-radius: 6px; }
+nav a.active { background: rgba(255,255,255,.2); font-weight: 700; }
+.who { opacity: .85; }
+.shell > main { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem; }
+.grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); align-items: end; }
+.scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tr.off td { color: var(--muted); }
